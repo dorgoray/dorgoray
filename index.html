@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>Dorgoray - দোরগোড়ায়</title>
   <link id="dynamic-favicon" rel="icon" href="https://cdn-icons-png.flaticon.com/512/3081/3081986.png" />
+    <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#14532d" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
@@ -1284,5 +1286,13 @@
       }
     }
   </script>
+    <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("sw.js").catch(() => {});
+      });
+    }
+    </script>
+
 </body>
 </html>
